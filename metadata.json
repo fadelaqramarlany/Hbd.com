@@ -1,0 +1,7 @@
+{
+  "name": "Birthday Greeting Ketua Mapia",
+  "description": "A festive birthday greeting page for the leader of Mapia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
